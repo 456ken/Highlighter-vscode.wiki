@@ -9,3 +9,5 @@ Welcome to the Highlighter-vscode wiki!
 [Javascript Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
 
 [Usage Node.js](https://nodejs.org/docs/latest-v8.x/api/synopsis.html)
+
+[ICONSVG](https://iconsvg.xyz/)
