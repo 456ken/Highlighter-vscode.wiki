@@ -11,3 +11,13 @@ Welcome to the Highlighter-vscode wiki!
 [Usage Node.js](https://nodejs.org/docs/latest-v8.x/api/synopsis.html)
 
 [ICONSVG](https://iconsvg.xyz/)
+
+---
+
+var text = "aaa bbb ccc ddd aaaa bbbb cccc."
+var label = "aaa";
+var regex3 = new RegExp('\\b\\S*' + label + '\\S*\\b', 'g');
+var match;
+while (match = regex3.exec(text)) {
+  console.log(match.index + ":" + match[0]);
+}
